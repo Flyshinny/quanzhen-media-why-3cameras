@@ -89,7 +89,8 @@ p{margin:0}
 .vs .arrow{font-size:1.6em;color:var(--muted)}
 .end{background:var(--red);color:#fff;border:none;text-align:center}
 .end p{font-size:1.15em;line-height:1.6}
-.end b{font-size:1.4em}
+.end b{font-size:1.3em}
+.end .nw{display:inline-block;white-space:nowrap}
 footer{text-align:center;color:var(--muted);font-size:.75em}
 
 @media (max-width:520px){
@@ -99,6 +100,9 @@ footer{text-align:center;color:var(--muted);font-size:.75em}
   .eq .box b{font-size:2.1em}
   .yr{font-size:.72em}
   .grid4{grid-template-columns:1fr}
+  .vs{flex-direction:column;gap:6px}
+  .vs .side{width:100%}
+  .vs .arrow{transform:rotate(90deg)}
 }
 </style>
 </head>
@@ -222,7 +226,7 @@ footer{text-align:center;color:var(--muted);font-size:.75em}
   <div class="vs">
     <div class="side old"><b>過去</b><span>中堅幹部</span><span>有收入、自己買機器</span></div>
     <div class="arrow">➜</div>
-    <div class="side new"><b>現在</b><span>20 歲以下學生</span><span>道二代、道三代<br>沒收入、買不起機器</span></div>
+    <div class="side new"><b>現在</b><span>20 歲以下學生</span><span>道二代、道三代</span><span>沒收入、買不起機器</span></div>
   </div>
   <ul class="list">
     <li><span class="ic">🌱</span><p>年輕人多一種方式<b>參與道場</b></p></li>
@@ -232,7 +236,7 @@ footer{text-align:center;color:var(--muted);font-size:.75em}
 </section>
 
 <section class="card end">
-  <p>買 3 部，是把<b>過去 3 年</b>該買的<br>一次補起來，<br>讓<b>年輕一代</b>接棒，<br>讓道場的好被<b>更多人看見</b>。</p>
+  <p><span class="nw">買 3 部，</span><span class="nw">是把<b>過去 3 年</b>該買的</span><span class="nw">一次補起來；</span><span class="nw">讓<b>年輕一代</b>接棒，</span><span class="nw">讓道場的好</span><span class="nw">被<b>更多人看見</b>。</span></p>
 </section>
 
 <footer>全真影音　整理於 115 年 12 月</footer>
