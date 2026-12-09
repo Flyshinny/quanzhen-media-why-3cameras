@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>全真影音：為什麼要一次買 3 部相機？</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="全真影音：為什麼要一次買 3 部相機？">
+<meta property="og:description" content="現有 1 部＋新買 3 部＝團隊出動最基本的 4 部。一頁看懂。">
+<meta property="og:image" content="https://flyshinny.github.io/quanzhen-media-why-3cameras/cover.png">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Serif+TC:wght@900&display=swap">
+<style>
+:root{
+  --bg:#fcfaf6; --paper:#fff; --fg:#2a211c; --muted:#6b5d54;
+  --red:#a3241d; --red-soft:#f6e3df; --gold:#9a6b14; --gold-soft:#f4ead3;
+  --green:#2f7a45; --green-soft:#e2f1e6; --line:#e3d9cf; --grey:#b9aea5;
+  --display:"Noto Serif TC","PMingLiU",serif;
+  --body:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:22px;line-height:1.7;
+  padding:24px max(16px,env(safe-area-inset-left)) 64px}
+.wrap{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--display);margin:0;line-height:1.35;text-wrap:balance}
+h1{font-size:2.2em;color:var(--red);text-align:center}
+h2{font-size:1.45em;margin-bottom:14px}
+h2 .n{display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;
+  background:var(--red);color:#fff;font-family:var(--body);font-size:.75em;margin-right:.35em;vertical-align:.12em}
+p{margin:0}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:24px 22px}
+.sub{color:var(--muted);text-align:center;font-size:1em}
+.big{font-weight:900;color:var(--red)}
+.note{color:var(--muted);font-size:.8em;margin-top:12px}
+
+/* 算式 */
+.eq{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+.eq .box{text-align:center;border-radius:16px;padding:12px 16px;min-width:120px}
+.eq .box b{display:block;font-size:2.6em;line-height:1.1;font-weight:900}
+.eq .box span{font-size:.9em}
+.eq .op{font-size:2.2em;font-weight:900;color:var(--muted)}
+.b1{background:#eee8e2}.b2{background:var(--gold-soft);color:var(--gold)}.b3{background:var(--red);color:#fff}
+
+/* 人與相機 */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 14px}
+.p{text-align:center;font-size:.85em}
+.p svg{width:100%;max-width:110px;height:auto;display:block;margin:0 auto 4px}
+.p.has{color:var(--green);font-weight:700}
+.p.no{color:var(--red);font-weight:700}
+
+/* 年表 */
+.years{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;margin:6px 0 12px}
+.yr{border-radius:12px;padding:10px 2px;font-size:.85em;line-height:1.35}
+.yr b{display:block;font-size:1.15em}
+.y-buy{background:var(--green-soft);color:var(--green)}
+.y-none{background:#eee8e2;color:var(--muted)}
+.y-now{background:var(--red);color:#fff}
+
+/* 條列（大圖示） */
+.list{display:flex;flex-direction:column;gap:14px;margin:0;padding:0;list-style:none}
+.list li{display:flex;gap:14px;align-items:flex-start}
+.list .ic{flex:0 0 52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.5em;background:var(--gold-soft)}
+
+/* 長條圖 */
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar .lab{display:flex;justify-content:space-between;gap:10px;font-size:.88em;line-height:1.4;margin-bottom:4px}
+.bar .lab b{color:var(--red);font-size:1.15em;white-space:nowrap}
+.bar .track{height:22px;background:#f1ebe5;border-radius:11px;overflow:hidden}
+.bar .fill{height:100%;background:var(--red);border-radius:11px}
+.bars.gold .fill{background:var(--gold)}.bars.gold .lab b{color:var(--gold)}
+.total{display:flex;justify-content:center;align-items:baseline;gap:8px;flex-wrap:wrap;
+  background:var(--red-soft);border-radius:16px;padding:14px;margin-bottom:18px;text-align:center}
+.total b{font-size:2.4em;font-weight:900;color:var(--red);line-height:1}
+
+/* 好處四格 */
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g{background:var(--gold-soft);border-radius:16px;padding:16px 14px;text-align:center;line-height:1.45}
+.g .e{font-size:2.2em;display:block;line-height:1.2;margin-bottom:6px}
+.g b{display:block;font-size:1.05em;margin-bottom:2px}
+.g span{font-size:.82em;color:var(--muted)}
+
+.end{background:var(--red);color:#fff;border:none;text-align:center}
+.end p{font-size:1.15em;line-height:1.6}
+.end b{font-size:1.4em}
+footer{text-align:center;color:var(--muted);font-size:.75em}
+
+@media (max-width:520px){
+  body{font-size:20px}
+  h1{font-size:1.75em}
+  .eq .box{min-width:90px;padding:10px}
+  .eq .box b{font-size:2.1em}
+  .yr{font-size:.72em}
+  .grid4{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <h1>為什麼要一次買<br>3 部相機？</h1>
+  <p class="sub">全真影音・一頁看懂</p>
+</header>
+
+<!-- 一句話結論 -->
+<section class="card">
+  <div class="eq">
+    <div class="box b1"><b>1</b><span>現在只有</span></div>
+    <div class="op">＋</div>
+    <div class="box b2"><b>3</b><span>這次要買</span></div>
+    <div class="op">＝</div>
+    <div class="box b3"><b>4</b><span>最基本需要</span></div>
+  </div>
+  <p class="sub" style="margin-top:10px">不是買多，是<span class="big">剛好補到夠用</span></p>
+</section>
+
+<!-- 1. 人多、機器少 -->
+<section class="card">
+  <h2><span class="n">1</span>4 個人出動，只有 1 部機器</h2>
+  <div class="people">
+    <div class="p has">
+      <svg viewBox="0 0 100 110"><circle cx="50" cy="28" r="18" fill="#2f7a45"/><path d="M18 108c0-26 14-44 32-44s32 18 32 44z" fill="#2f7a45"/><rect x="30" y="66" width="40" height="28" rx="5" fill="#2a211c"/><circle cx="50" cy="80" r="9" fill="#fff"/><circle cx="50" cy="80" r="5" fill="#2a211c"/></svg>
+      拍照<br>有機器
+    </div>
+    <div class="p no">
+      <svg viewBox="0 0 100 110"><circle cx="50" cy="28" r="18" fill="#b9aea5"/><path d="M18 108c0-26 14-44 32-44s32 18 32 44z" fill="#b9aea5"/><text x="50" y="96" font-size="38" font-weight="900" text-anchor="middle" fill="#a3241d">？</text></svg>
+      拍照<br>沒機器
+    </div>
+    <div class="p no">
+      <svg viewBox="0 0 100 110"><circle cx="50" cy="28" r="18" fill="#b9aea5"/><path d="M18 108c0-26 14-44 32-44s32 18 32 44z" fill="#b9aea5"/><text x="50" y="96" font-size="38" font-weight="900" text-anchor="middle" fill="#a3241d">？</text></svg>
+      錄影<br>沒機器
+    </div>
+    <div class="p no">
+      <svg viewBox="0 0 100 110"><circle cx="50" cy="28" r="18" fill="#b9aea5"/><path d="M18 108c0-26 14-44 32-44s32 18 32 44z" fill="#b9aea5"/><text x="50" y="96" font-size="38" font-weight="900" text-anchor="middle" fill="#a3241d">？</text></svg>
+      錄影<br>沒機器
+    </div>
+  </div>
+  <p>大型活動至少要 <span class="big">2 人拍照＋2 人錄影</span>，現在 <span class="big">3 個人</span>只能空手。</p>
+</section>
+
+<!-- 2. 3 年沒買 -->
+<section class="card">
+  <h2><span class="n">2</span>3 年沒買，一次補齊</h2>
+  <div class="years">
+    <div class="yr y-buy"><b>112年</b>買 1 部</div>
+    <div class="yr y-none"><b>113年</b>沒買</div>
+    <div class="yr y-none"><b>114年</b>沒買</div>
+    <div class="yr y-none"><b>115年</b>沒買</div>
+    <div class="yr y-now"><b>116年</b>補 3 部</div>
+  </div>
+  <p>成立到現在只買過 <span class="big">1 部相機、2 顆鏡頭</span>。這 3 年都靠學長<span class="big">自己的機器</span>撐著。</p>
+</section>
+
+<!-- 3. 現在的困境 -->
+<section class="card">
+  <h2><span class="n">3</span>機器不夠，會發生什麼事？</h2>
+  <ul class="list">
+    <li><span class="ic">📺</span><p>一開直播，就<b>沒機器拍照、錄影</b>，只能二選一</p></li>
+    <li><span class="ic">🙋</span><p>帶機器的學長<b>一沒來</b>，當天就缺機器</p></li>
+    <li><span class="ic">🎓</span><p>買<b>同一型號</b>，大家學一次就會用，好教好上手</p></li>
+  </ul>
+</section>
+
+<!-- 4. 多機直播觀看 -->
+<section class="card">
+  <h2><span class="n">4</span>多機直播，有人在看嗎？</h2>
+  <div class="total"><span>4 場直播共</span><b>8,969</b><span>次觀看</span></div>
+  <div class="bars">
+    <div class="bar"><div class="lab"><span>2026 新春團拜</span><b>3,023</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="bar"><div class="lab"><span>2023 陳前人成道五週年緬懷感恩大會</span><b>3,012</b></div><div class="track"><div class="fill" style="width:99.6%"></div></div></div>
+    <div class="bar"><div class="lab"><span>2026 忠恕青年大會師表演</span><b>1,545</b></div><div class="track"><div class="fill" style="width:51.1%"></div></div></div>
+    <div class="bar"><div class="lab"><span>2026 全真 45 週年慶</span><b>1,389</b></div><div class="track"><div class="fill" style="width:45.9%"></div></div></div>
+  </div>
+  <p class="note">※ 這些影片都設「不公開」，只有拿到連結的人才看得到。若公開，人數會更多。</p>
+</section>
+
+<!-- 5. 粉專成效 -->
+<section class="card">
+  <h2><span class="n">5</span>粉專才開 1 個多月</h2>
+  <div class="total"><span>11 月至今，影片＋照片共</span><b>39,914</b><span>次觀看</span></div>
+  <p style="font-weight:700;margin-bottom:10px">🎬 影片（共 29,035 次）</p>
+  <div class="bars">
+    <div class="bar"><div class="lab"><span>115年 中部道親聯合法會（短片）</span><b>10,980</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="bar"><div class="lab"><span>忠恕青年 青春舞道回顧 MV</span><b>6,352</b></div><div class="track"><div class="fill" style="width:57.9%"></div></div></div>
+    <div class="bar"><div class="lab"><span>忠恕青年大會師回顧</span><b>5,223</b></div><div class="track"><div class="fill" style="width:47.6%"></div></div></div>
+    <div class="bar"><div class="lab"><span>全真青年手語團練（短片）</span><b>4,696</b></div><div class="track"><div class="fill" style="width:42.8%"></div></div></div>
+    <div class="bar"><div class="lab"><span>全真青年共融之夜</span><b>1,784</b></div><div class="track"><div class="fill" style="width:16.2%"></div></div></div>
+  </div>
+  <p style="font-weight:700;margin:20px 0 10px">📷 照片（共 10,879 次）</p>
+  <div class="bars gold">
+    <div class="bar"><div class="lab"><span>青年大會師 照片搶先看</span><b>5,101</b></div><div class="track"><div class="fill" style="width:46.5%"></div></div></div>
+    <div class="bar"><div class="lab"><span>青年大會師 彩排</span><b>2,659</b></div><div class="track"><div class="fill" style="width:24.2%"></div></div></div>
+    <div class="bar"><div class="lab"><span>全真新道親法會</span><b>1,118</b></div><div class="track"><div class="fill" style="width:10.2%"></div></div></div>
+    <div class="bar"><div class="lab"><span>天儲區宜蘭辦道旅遊</span><b>1,022</b></div><div class="track"><div class="fill" style="width:9.3%"></div></div></div>
+    <div class="bar"><div class="lab"><span>全真青年手語團練</span><b>979</b></div><div class="track"><div class="fill" style="width:8.9%"></div></div></div>
+  </div>
+  <p class="note">※ 瑞周全真粉絲專頁，11 月以前沒有人經營。照片長條與影片用同一把尺。</p>
+</section>
+
+<!-- 6. 好處 -->
+<section class="card">
+  <h2><span class="n">6</span>多機直播的 4 個好處</h2>
+  <div class="grid4">
+    <div class="g"><span class="e">📺</span><b>像電視台一樣</b><span>沒到場的道親，在家也身歷其境</span></div>
+    <div class="g"><span class="e">👀</span><b>坐後面也看得清楚</b><span>大螢幕看到不同角度的畫面</span></div>
+    <div class="g"><span class="e">✂️</span><b>馬上剪成精華</b><span>直播完就能剪，讓道親回味</span></div>
+    <div class="g"><span class="e">🌏</span><b>24 小時傳到世界</b><span>把道場的好，推廣給更多人</span></div>
+  </div>
+</section>
+
+<section class="card end">
+  <p>買 3 部，是把<b>過去 3 年</b>該買的<br>一次補起來，<br>讓道場的好被<b>更多人看見</b>。</p>
+</section>
+
+<footer>全真影音　整理於 115 年 12 月</footer>
+</main>
+</body>
+</html>
